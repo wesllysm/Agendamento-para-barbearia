@@ -38,9 +38,9 @@ Teste rápido: `psql -d barbearia -f database/V1__modelo_fisico.sql -f database/
 **Stack:** Spring Web, Data JPA, Validation, Security (JWT stateless), Flyway, PostgreSQL, Lombok.
 
 ```bash
-createdb barbearia                       # o Flyway cria as tabelas na 1ª execução
+createdb barbearia                       
 cd backend
-DB_USER=postgres DB_PASSWORD=postgres mvn spring-boot:run   # ou rode BarbeariaApplication pelo IntelliJ/VS Code
+DB_USER=postgres DB_PASSWORD=postgres mvn spring-boot:run   
 ```
 
 Na primeira execução são criados os usuários internos (senhas com BCrypt):
@@ -81,7 +81,7 @@ HTML, CSS e JS puros, sem build — basta abrir `frontend/index.html` no navegad
 
 Contas do modo demo: cliente `joao@email.com / Cliente@123` · gestor `gestor@barbearia.com / Admin@123` · funcionário `recepcao@barbearia.com / Func@123`.
 
-## Premissas adotadas (confirmar com o grupo/professor)
+## Premissas adotadas 
 
 1. **Taxa de agendamento** = R$ 10,00, funciona como sinal e é **abatida** do valor no dia. Configurável na tabela `configuracao`.
 2. **Desconto de aniversário** = 10% quando o atendimento cai no mês de nascimento do cliente.
