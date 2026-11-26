@@ -27,6 +27,8 @@
 }
 .nav a:hover, .nav button.navlink:hover { background: var(--paper-2); color: var(--text); }
 .nav a[aria-current="page"] { color: #fff; background: var(--ink); }
+.nav a.nav-equipe { border: 1.5px solid var(--ink); color: var(--text); margin-left: 6px; }
+.nav a.nav-equipe:hover { background: var(--ink); color: #fff; }
 .ola { font-size: 14px; color: var(--muted); padding-left: 8px; font-weight: 600; }
 
 /* ---------- hero ---------- */
